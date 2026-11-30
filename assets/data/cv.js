@@ -29,6 +29,17 @@ window.CV = {
   },
   {
    "kind": "intl",
+   "authors": "T. Bui, S.Y. Kim, B.H. Kang, Y.S. Kim, Y.G. Bae, D.K. Lee, J.Y. Park*",
+   "title": "Fuel cell based tri-generation system for greenhouses - part 2. Cooling",
+   "journal": "Energy Reports",
+   "volume": "16",
+   "pages": "109912",
+   "year": 2026,
+   "main": false,
+   "doi": "10.1016/j.egyr.2026.109912"
+  },
+  {
+   "kind": "intl",
    "authors": "A.D. Nguyen, J.Y. Park, Y.G. Bae, D.K. Lee, Y.S. Kim",
    "title": "A 20 kW solid oxide electrolysis cell system with hydrogen recirculation: operational performance and thermodynamic evaluation",
    "journal": "Energy Conversion and Management",
